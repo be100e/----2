@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 24px;
+    background:#141a3c;
+    color:white;
+    font-family: 'Poppins', sans-serif;
+   
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(20,26,60,0.75), rgba(20,26,60,0.75)),
+    url("madar.jpg") center / cover no-repeat;
+}
+
+nav{ 
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+button{
+    padding: 16px;
+    border:none;
+    border-radius: 16px;
+    background:#1e2652;
+    color:white;
+    font-family:inherit;
+    font-size: 18px;
+    text-align: right;
+    cursor: pointer;
+}
+.topbar{
+    display: flex;
+    justify-content: space-between;
+}
+.topbar button{
+    padding: 10px 14px;
+    border: none;
+}
