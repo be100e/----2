@@ -50,3 +50,11 @@ button, nav a{
     padding: 10px 14px;
     border: none;
 }
+.logo {
+    font: size 8px;
+    font-weight: 700;
+    text-align: center;
+}
+.greeting {
+    font: size 36px;
+}
