@@ -12,6 +12,17 @@ body{
   background:
     linear-gradient(rgba(20,26,60,0.75), rgba(20,26,60,0.75)),
     url("madar.jpg") center / cover no-repeat;
+  
+    animation: enter 0.4s ease;
+}
+
+@keyframes enter {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+button:active, nav a:active {
+  transform: scale(0.95);
 }
 
 nav{ 
@@ -19,15 +30,16 @@ nav{
     flex-direction: column;
     gap: 12px;
 }
-button{
+button, nav a{
     padding: 16px;
     border:none;
     border-radius: 16px;
     background:#1e2652;
     color:white;
     font-family:inherit;
+ text-decoration:none;
+    text-align: center;
     font-size: 18px;
-    text-align: right;
     cursor: pointer;
 }
 .topbar{
