@@ -58,3 +58,15 @@ button, nav a{
 .greeting {
     font: size 36px;
 }
+.hours{
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+}
+.hour{
+    flex:0 0 70px;
+    padding: 12px 0;
+    text-align: center;
+    border:1px solid #7c5cff;
+    border-radius: 10px;
+}
